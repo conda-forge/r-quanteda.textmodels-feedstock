@@ -3,7 +3,7 @@
 
 package:
   name: r-quanteda.textmodels
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1182375c7b16285d748c50227c2ade54b91d9364ed8038521a98879205a01979
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
